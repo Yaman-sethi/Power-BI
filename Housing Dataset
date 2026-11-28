@@ -1,0 +1,66 @@
+Housing Market Analysis Dashboard | Power BI
+
+Project Overview
+
+This project focuses on analysing housing market trends, property sales performance, regional price variations, and house-type distribution using Microsoft Power BI.
+
+The interactive dashboard provides insights into sales growth, purchase prices, offer prices, regional performance, and housing characteristics to support data-driven real estate analysis.
+
+Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- DAX (Data Analysis Expressions)
+- Data Modelling
+- Data Visualisation
+
+Dashboard Pages
+
+1. House Market Overview
+- Analysed year-over-year (YoY) sales growth by sales type.
+- Compared offer prices with purchase prices.
+- Evaluated median sales price changes across regions.
+- Displayed units sold in the latest year and quarter.
+- Analysed sales performance over the last 12 months.
+
+2. Sales Performance
+- Analysed sales performance across different regions.
+- Displayed total year-to-date (YTD) sales.
+- Compared average price per square metre across regions.
+- Analysed offer-to-square-metre ratios by sales type.
+- Used key influencers analysis to explore factors associated with purchase prices.
+
+3. House Type Analysis
+- Compared different house types using clustered column and bar charts.
+- Analysed housing distribution across property types.
+- Used interactive slicers to filter data by:
+  - Area
+  - City
+  - Region
+  - Sales Type
+
+Key Metrics & Analysis
+
+- Year-over-Year (YoY) Sales Growth
+- Last 12 Months Sales
+- Total Year-to-Date (YTD) Sales
+- Units Sold in Latest Year & Quarter
+- Median Sales Price Change
+- Average Price per Square Metre
+- Offer-to-Square-Metre Ratio
+- Purchase Price Analysis
+
+Interactive Features
+
+- Dynamic slicers for filtering housing data.
+- Interactive charts and cross-filtering.
+- Regional sales comparisons.
+- Key Influencers visual for purchase price analysis.
+- Multiple visualisations for comparing housing categories and sales performance.
+
+Project Objective
+
+The objective of this project is to transform housing market data into meaningful visual insights, evaluate regional sales performance, understand property pricing patterns, and analyse housing market trends through an interactive Power BI dashboard.
+
+Conclusion
+
+This project demonstrates practical skills in Power BI dashboard development, data modelling, DAX measures, sales performance analysis, KPI reporting, and interactive data visualisation.
